@@ -2352,7 +2352,7 @@
   (gr_text "00" (at 126.5 115.871993) (layer "F.SilkS") (tstamp 33600c77-3b9e-47b4-9004-f6bf5d7e0887)
     (effects (font (size 1 1) (thickness 0.16)) (justify left bottom))
   )
-  (gr_text "TCA9555 IO Expander\nJono F." (at 128.9 83) (layer "F.SilkS") (tstamp 3bcc9e0e-5927-41a1-9aa9-6aa911c36376)
+  (gr_text "TCA9555 IO Expander\nJonoerik\nCERN-OHL-P v2" (at 128.9 85) (layer "F.SilkS") (tstamp 3bcc9e0e-5927-41a1-9aa9-6aa911c36376)
     (effects (font (size 1.2 1.2) (thickness 0.16)) (justify left bottom))
   )
   (gr_text "-0-" (at 122.2202 110.324787) (layer "F.SilkS") (tstamp 4745941a-ad5d-4e57-89ca-8aa77bd23388)

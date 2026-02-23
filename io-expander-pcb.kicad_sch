@@ -1163,6 +1163,14 @@
     (uuid ff949885-59b7-4767-b417-4c1417b764d5)
   )
 
+  (text_box "Copyright Jonoerik 2026.\nThis source describes Open Hardware and is licensed under the CERN-OHL-P v2\nYou may redistribute and modify this documentation and make products using it under the terms of the CERN-OHL-P v2 (https:/cern.ch/cern-ohl). This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-P v2 for applicable conditions\n"
+    (at 30.48 155.575 0) (size 74.295 22.86)
+    (stroke (width 0) (type default))
+    (fill (type none))
+    (effects (font (size 1.27 1.27)) (justify left top))
+    (uuid 3ba8be51-4de9-4b62-8aee-e376492e7d92)
+  )
+
   (global_label "A1" (shape input) (at 183.515 97.155 180) (fields_autoplaced)
     (effects (font (size 1.27 1.27)) (justify right))
     (uuid 105456d7-c80e-4624-a10e-5ee6794556e6)
